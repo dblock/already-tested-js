@@ -31,7 +31,7 @@ jobs:
           check: package-node${{ matrix.entry.node }}
       - name: Set Up Node.js
         if: steps.local.outputs.skip != 'true'
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: ${{ matrix.entry.node }}
           cache: npm
